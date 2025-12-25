@@ -1,0 +1,2 @@
+scenario,client_id,packets_received,packets_sent,packets_lost,latency_mean,latency_median,latency_p95,jitter_mean,jitter_median,jitter_p95,position_error_mean,position_error_median,position_error_p95
+client_1,33,1113,0,0,4.18,2,11,0.62,0,4,0.3056,0.3219,0.4745

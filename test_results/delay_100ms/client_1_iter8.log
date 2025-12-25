@@ -1,0 +1,9 @@
+Initialized: test_results/test_delay_100ms_iter8_traffic.pcap
+Sent JOIN request
+Joined as user 30, grid 10x10
+Running test for 30 seconds...
+Test complete, generating report...
+Summary report saved: test_results/delay_100ms/test_delay_100ms_iter8_client_1_summary.csv
+Closed test_results/test_delay_100ms_iter8_traffic.pcap (1203 packets)
+Initialized: test_results/test_delay_100ms_iter8_traffic.pcap
+Received 1171 snapshots

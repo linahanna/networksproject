@@ -1,0 +1,9 @@
+Initialized: test_results/test_loss_5pct_iter20_traffic.pcap
+Sent JOIN request
+Joined as user 80, grid 10x10
+Running test for 30 seconds...
+Test complete, generating report...
+Summary report saved: test_results/loss_5pct/test_loss_5pct_iter20_client_3_summary.csv
+Closed test_results/test_loss_5pct_iter20_traffic.pcap (1193 packets)
+Initialized: test_results/test_loss_5pct_iter20_traffic.pcap
+Received 1160 snapshots

@@ -1,0 +1,149 @@
+Listening on 0.0.0.0:9000
+Join request from ('127.0.0.1', 40470) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 40470) — user_id=1
+Join request from ('127.0.0.1', 49057) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 49057) — user_id=2
+Join request from ('127.0.0.1', 53969) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 53969) — user_id=3
+Join request from ('127.0.0.1', 55278) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 55278) — user_id=4
+Join request from ('127.0.0.1', 36040) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 36040) — user_id=5
+Join request from ('127.0.0.1', 52857) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 52857) — user_id=6
+Join request from ('127.0.0.1', 35172) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 35172) — user_id=7
+Join request from ('127.0.0.1', 41508) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 41508) — user_id=8
+Client 1 at ('127.0.0.1', 40470) timed out (no heartbeat).
+Client 4 at ('127.0.0.1', 55278) timed out (no heartbeat).
+Client 2 at ('127.0.0.1', 49057) timed out (no heartbeat).
+Client 3 at ('127.0.0.1', 53969) timed out (no heartbeat).
+Join request from ('127.0.0.1', 36414) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 36414) — user_id=9
+Join request from ('127.0.0.1', 51539) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 51539) — user_id=10
+Join request from ('127.0.0.1', 53321) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 53321) — user_id=11
+Join request from ('127.0.0.1', 46319) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 46319) — user_id=12
+Client 5 at ('127.0.0.1', 36040) timed out (no heartbeat).
+Client 6 at ('127.0.0.1', 52857) timed out (no heartbeat).
+Client 7 at ('127.0.0.1', 35172) timed out (no heartbeat).
+Client 8 at ('127.0.0.1', 41508) timed out (no heartbeat).
+Join request from ('127.0.0.1', 34043) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 34043) — user_id=13
+Join request from ('127.0.0.1', 54483) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 54483) — user_id=14
+Join request from ('127.0.0.1', 33655) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 33655) — user_id=15
+Join request from ('127.0.0.1', 59691) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 59691) — user_id=16
+Client 9 at ('127.0.0.1', 36414) timed out (no heartbeat).
+Client 11 at ('127.0.0.1', 53321) timed out (no heartbeat).
+Client 10 at ('127.0.0.1', 51539) timed out (no heartbeat).
+Client 12 at ('127.0.0.1', 46319) timed out (no heartbeat).
+Join request from ('127.0.0.1', 55858) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 55858) — user_id=17
+Join request from ('127.0.0.1', 38730) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 38730) — user_id=18
+Join request from ('127.0.0.1', 52056) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 52056) — user_id=19
+Join request from ('127.0.0.1', 44401) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 44401) — user_id=20
+Client 13 at ('127.0.0.1', 34043) timed out (no heartbeat).
+Client 14 at ('127.0.0.1', 54483) timed out (no heartbeat).
+Client 15 at ('127.0.0.1', 33655) timed out (no heartbeat).
+Client 16 at ('127.0.0.1', 59691) timed out (no heartbeat).
+Join request from ('127.0.0.1', 59675) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 59675) — user_id=21
+Join request from ('127.0.0.1', 41584) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 41584) — user_id=22
+Join request from ('127.0.0.1', 41667) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 41667) — user_id=23
+Join request from ('127.0.0.1', 51887) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 51887) — user_id=24
+Client 17 at ('127.0.0.1', 55858) timed out (no heartbeat).
+Client 18 at ('127.0.0.1', 38730) timed out (no heartbeat).
+Client 20 at ('127.0.0.1', 44401) timed out (no heartbeat).
+Client 19 at ('127.0.0.1', 52056) timed out (no heartbeat).
+Join request from ('127.0.0.1', 36028) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 36028) — user_id=25
+Join request from ('127.0.0.1', 42377) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 42377) — user_id=26
+Join request from ('127.0.0.1', 43644) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 43644) — user_id=27
+Join request from ('127.0.0.1', 39682) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 39682) — user_id=28
+Client 21 at ('127.0.0.1', 59675) timed out (no heartbeat).
+Client 22 at ('127.0.0.1', 41584) timed out (no heartbeat).
+Client 23 at ('127.0.0.1', 41667) timed out (no heartbeat).
+Client 24 at ('127.0.0.1', 51887) timed out (no heartbeat).
+Join request from ('127.0.0.1', 46859) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 46859) — user_id=29
+Join request from ('127.0.0.1', 38071) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 38071) — user_id=30
+Join request from ('127.0.0.1', 51325) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 51325) — user_id=31
+Join request from ('127.0.0.1', 51434) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 51434) — user_id=32
+Client 25 at ('127.0.0.1', 36028) timed out (no heartbeat).
+Client 26 at ('127.0.0.1', 42377) timed out (no heartbeat).
+Client 27 at ('127.0.0.1', 43644) timed out (no heartbeat).
+Client 28 at ('127.0.0.1', 39682) timed out (no heartbeat).
+Join request from ('127.0.0.1', 58235) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 58235) — user_id=33
+Join request from ('127.0.0.1', 55488) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 55488) — user_id=34
+Join request from ('127.0.0.1', 51211) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 51211) — user_id=35
+Join request from ('127.0.0.1', 32954) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 32954) — user_id=36
+Client 29 at ('127.0.0.1', 46859) timed out (no heartbeat).
+Client 31 at ('127.0.0.1', 51325) timed out (no heartbeat).
+Client 30 at ('127.0.0.1', 38071) timed out (no heartbeat).
+Client 32 at ('127.0.0.1', 51434) timed out (no heartbeat).
+Join request from ('127.0.0.1', 38760) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 38760) — user_id=37
+Join request from ('127.0.0.1', 47535) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 47535) — user_id=38
+Join request from ('127.0.0.1', 43634) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 43634) — user_id=39
+Join request from ('127.0.0.1', 43045) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 43045) — user_id=40
+Client 34 at ('127.0.0.1', 55488) timed out (no heartbeat).
+Client 33 at ('127.0.0.1', 58235) timed out (no heartbeat).
+Client 35 at ('127.0.0.1', 51211) timed out (no heartbeat).
+Client 36 at ('127.0.0.1', 32954) timed out (no heartbeat).
+Join request from ('127.0.0.1', 45036) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 45036) — user_id=41
+Join request from ('127.0.0.1', 48533) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 48533) — user_id=42
+Join request from ('127.0.0.1', 40512) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 40512) — user_id=43
+Join request from ('127.0.0.1', 58315) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 58315) — user_id=44
+Client 38 at ('127.0.0.1', 47535) timed out (no heartbeat).
+Client 39 at ('127.0.0.1', 43634) timed out (no heartbeat).
+Client 37 at ('127.0.0.1', 38760) timed out (no heartbeat).
+Client 40 at ('127.0.0.1', 43045) timed out (no heartbeat).
+Join request from ('127.0.0.1', 59921) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 59921) — user_id=45
+Join request from ('127.0.0.1', 55751) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 55751) — user_id=46
+Join request from ('127.0.0.1', 45111) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 45111) — user_id=47
+Join request from ('127.0.0.1', 45862) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 45862) — user_id=48
+Client 41 at ('127.0.0.1', 45036) timed out (no heartbeat).
+Client 42 at ('127.0.0.1', 48533) timed out (no heartbeat).
+Client 43 at ('127.0.0.1', 40512) timed out (no heartbeat).
+Client 44 at ('127.0.0.1', 58315) timed out (no heartbeat).
+Join request from ('127.0.0.1', 55711) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 55711) — user_id=49
+Join request from ('127.0.0.1', 35038) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 35038) — user_id=50
+Join request from ('127.0.0.1', 36432) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 36432) — user_id=51
+Join request from ('127.0.0.1', 51546) (29 bytes)
+Sent ACK_JOINING to ('127.0.0.1', 51546) — user_id=52

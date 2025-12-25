@@ -1,0 +1,8 @@
+Initialized: test_results/test_baseline_iter14_traffic.pcap
+Sent JOIN request
+Joined as user 53, grid 10x10
+Running test for 30 seconds...
+Test complete, generating report...
+Summary report saved: test_results/baseline/test_baseline_iter14_client_2_summary.csv
+Closed test_results/test_baseline_iter14_traffic.pcap (1216 packets)
+Received 1183 snapshots

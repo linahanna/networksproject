@@ -1,0 +1,13 @@
+scenario,metric,mean,median,p95
+baseline,latency,8.4209,7,24
+baseline,jitter,1.1523,0,5
+baseline,error,0.1242,0.1137,28
+delay_100ms,latency,108.04,107,125
+delay_100ms,jitter,3.1239,2,12
+delay_100ms,error,0.1424,0.12 35,0.3123
+loss_2pct,latency,9.05,7,38
+loss_2pct,jitter,3.8437,1,22
+loss_2pct,error,0.2457,0.1935,0.46
+loss_5pct,latency,11.1809,8,52
+loss_5pct,jitter,6.2518,2,31
+loss_5pct,error,0.3834,0.2235,0.4964
